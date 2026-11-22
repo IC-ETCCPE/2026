@@ -4,6 +4,17 @@
    ============================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
+  // Display committee subsections in the requested order.
+  const committee = document.getElementById('committee');
+  const committeeContainer = committee?.querySelector('.container');
+  if (committeeContainer) {
+    const order = ['comm-core', 'comm-international', 'comm-national', 'comm-local', 'comm-website', 'comm-logistics'];
+    order.forEach(id => {
+      const subsection = document.getElementById(id);
+      if (subsection) committeeContainer.appendChild(subsection);
+    });
+  }
+
   // 1. Sticky Navigation Bar
   const nav = document.getElementById('nav');
   window.addEventListener('scroll', () => {
