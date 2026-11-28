@@ -218,15 +218,16 @@ document.addEventListener('DOMContentLoaded', () => {
       'Prof. Marcin Kobielusz',
       'Prof. Sonil Nanda',
       'Prof. Vimal C. Srivastava',
-      'Prof. Vikram Vishal',
       'Prof. Debasis Sarkar',
       'Prof. Sridharakumar Narasimhan',
       'Prof. Sudhanshu Sharma',
       'Prof. Mani Bhushan',
       'Eran Edri',
-      'Harishchandra Singh'
+      'Harishchandra Singh',
+      'Dr. V. N. Lad',
+      'Dr. Vinoth Kumar Raja'
     ];
-    const plenaryNames = ['Prof. Kaustubha Mohanty', 'Prof. Suddhasatwa Basu'];
+    const plenaryNames = ['Prof. K. Suresh Akkihebbal'];
     const getCardName = card => card.querySelector('.speaker-name').textContent.trim();
     const findCards = names => names.map(name => speakerCards.find(card => getCardName(card) === name)).filter(Boolean);
     const categoryDefinitions = [
