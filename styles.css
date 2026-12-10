@@ -515,7 +515,7 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 180px 24px 80px 24px;
+  padding: 240px 24px 80px 24px;
   overflow: hidden;
   color: var(--white);
 }
@@ -888,6 +888,23 @@ section {
 .home-highlights {
   padding: 52px 0;
   background: var(--white);
+}
+
+.inaugural-bulletin {
+  position: relative;
+  margin-bottom: 28px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(217, 119, 6, 0.24);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+}
+
+.inaugural-bulletin img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .awards-bulletin {
@@ -1297,17 +1314,41 @@ section {
 }
 
 /* DATES & TIMELINE */
-.home-date-notice {
+.home-notices {
   position: absolute;
   top: 78px;
   left: 0;
   z-index: 2;
   width: 100%;
+}
+
+.home-date-notice {
   padding: 12px 24px;
   color: var(--white);
   background: rgba(15, 23, 42, 0.94);
   border-bottom: 2px solid #ef4444;
   animation: bulletin-flash 1.8s ease-in-out infinite;
+}
+
+.home-grant-notice {
+  display: block;
+  width: 100%;
+  padding: 12px 24px;
+  color: var(--navy-deep);
+  background: var(--amber-gold);
+  border-bottom: 2px solid var(--amber-light);
+  font-size: 1rem;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.home-grant-notice:hover,
+.home-grant-notice:focus-visible {
+  color: var(--white);
+  background: var(--teal-primary);
 }
 
 @keyframes bulletin-flash {
@@ -2101,11 +2142,19 @@ section {
 }
 
 .silver-sponsor-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
-.silver-sponsor-grid .sponsor-partner-card:last-child {
-  grid-column: 3;
+.silver-sponsor-grid > .sponsor-partner-card {
+  grid-column: span 2;
+}
+
+.silver-sponsor-grid > .sponsor-partner-card:nth-last-child(2) {
+  grid-column: 2 / span 2;
+}
+
+.silver-sponsor-grid > .sponsor-partner-card:last-child {
+  grid-column: 4 / span 2;
 }
 
 .industrial-sponsor-grid .sponsor-partner-logo {
@@ -2411,6 +2460,54 @@ section {
   background: var(--sand-bg);
 }
 
+.programme-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: -12px 0 32px;
+}
+
+.programme-actions .btn-outline {
+  color: var(--teal-primary);
+  border: 1px solid rgba(13, 115, 119, 0.3);
+  background: var(--white);
+}
+
+.programme-actions .btn-outline:hover,
+.programme-actions .btn-outline:focus-visible {
+  color: var(--white);
+  border-color: var(--teal-primary);
+  background: var(--teal-primary);
+}
+
+.programme-pdf-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+.programme-pdf {
+  display: block;
+  width: 100%;
+  height: 900px;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .programme-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .programme-pdf {
+    height: 720px;
+  }
+}
+
 .campus-section {
   background: var(--sand-bg);
 }
@@ -2706,7 +2803,7 @@ section {
   }
 
   .hero {
-    padding: 200px 24px 80px;
+    padding: 360px 24px 80px;
   }
 
   .nav {
@@ -2767,8 +2864,11 @@ section {
     gap: 20px;
   }
 
-  .home-date-notice {
+  .home-notices {
     top: 70px;
+  }
+
+  .home-date-notice {
     padding: 10px 18px;
   }
 
@@ -2824,6 +2924,10 @@ section {
     gap: 14px;
   }
 
+  .silver-sponsor-grid > .sponsor-partner-card {
+    grid-column: auto;
+  }
+
   .silver-sponsor-grid .sponsor-partner-card:last-child {
     grid-column: auto;
   }
@@ -2854,6 +2958,7 @@ section {
   .awards-bulletin {
     padding: 20px 18px 18px 22px;
   }
+
 
   .awards-bulletin-header {
     align-items: flex-start;
@@ -2888,7 +2993,7 @@ section {
   }
 
   .hero {
-    padding: 260px 24px 80px;
+    padding: 500px 24px 80px;
   }
 
   section {
@@ -2959,8 +3064,11 @@ section {
     gap: 20px;
   }
 
-  .home-date-notice {
+  .home-notices {
     top: 70px;
+  }
+
+  .home-date-notice {
     padding: 10px 16px;
   }
 

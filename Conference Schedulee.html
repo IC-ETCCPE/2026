@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conference Schedule, 19–20 December 2026</title>
+<meta name="claude:search" content="Two-day conference programme for Jodhpur, 19 and 20 December 2026. Browse day-by-day timelines, parallel session charts by theme, and poster sessions with judges. Colour-coded by theme; similar to a conference agenda or timetable.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#eef3f7;--fg:#10243d;--mut:#647087;--line:#dbe3ec;--card:#fff;--ink:#0b5c62;--on:#fff;
+--C:#b86e00;--G:#087c73;--W:#5d842d;--A:#6656a7;--navy:#10243d;--gold:#d99a24}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1424;--fg:#e8edf7;--mut:#9aa6bd;--line:#26314a;--card:#161e33;--ink:#8fb4ff;--on:#0e1424;--C:#f0a734;--G:#38c2b4;--W:#8cc96a;--A:#a58cf0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1424;--fg:#e8edf7;--mut:#9aa6bd;--line:#26314a;--card:#161e33;--ink:#8fb4ff;--on:#0e1424;--C:#f0a734;--G:#38c2b4;--W:#8cc96a;--A:#a58cf0}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#f8fafc 0,#eef3f7 100%);color:var(--fg);font:400 15px/1.5 Manrope,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px 60px}
+.schedule-hero{position:relative;margin:0 0 22px;padding:34px 36px 30px;overflow:hidden;color:#fff;background:linear-gradient(120deg,#10243d,#0b6670);border-radius:0 0 20px 20px;box-shadow:0 14px 32px rgba(16,36,61,.18)}
+.schedule-hero:after{position:absolute;right:-70px;top:-130px;width:340px;height:340px;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025);content:"";pointer-events:none}
+.eyebrow{display:block;margin-bottom:12px;color:#f2c56b;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.schedule-hero h1{position:relative;z-index:1;margin:0;color:#fff;font-size:clamp(30px,5vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.035em}
+.sub{position:relative;z-index:1;margin:10px 0 0;color:#e0edf1;font-size:15px;font-weight:600}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;margin:18px 0 12px;padding:8px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(16,36,61,.08);display:flex;gap:8px;flex-wrap:wrap;backdrop-filter:blur(12px)}
+.bar button{font:700 14px Manrope,system-ui,sans-serif;padding:10px 18px;border-radius:9px;border:0;background:transparent;color:var(--mut);cursor:pointer;transition:.2s ease}
+.bar button:hover{color:var(--ink);background:#edf5f4}
+.bar button[aria-selected=true]{background:var(--ink);color:#fff;box-shadow:0 5px 14px rgba(11,92,98,.22)}
+.bar button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px;font-size:12px;color:var(--mut)}
+.legend span{padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.75)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.row{display:grid;grid-template-columns:118px 1fr;gap:14px;margin:8px 0;padding:12px 14px;border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:10px;background:var(--card);box-shadow:0 4px 14px rgba(16,36,61,.04)}
+.tm{font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.ev b{font-weight:700}.ev small{display:block;color:var(--mut);margin-top:2px}
+.ev.hl b{font-size:16px}.ev.hl{border-left:0}.ev.meal{color:var(--mut);font-style:italic}
+.sess{margin:22px 0;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(16,36,61,.07)}
+.sh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin:-18px -18px 16px;padding:16px 18px;border-radius:16px 16px 0 0;background:linear-gradient(135deg,#f4f7fa,var(--card));border-bottom:1px solid var(--line)}
+.sh h2{margin:0;font-size:20px;color:var(--navy)}.sh span{color:#fff;font-weight:800;padding:6px 10px;border-radius:999px;background:var(--ink);font-size:12px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.col{border-top:5px solid var(--k);border-radius:10px;background:color-mix(in srgb,var(--k) 7%,var(--card));padding:14px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--k) 12%,transparent)}
+.col h3{margin:0;font-size:15px;color:var(--k)}
+.ch{font-size:12px;color:var(--mut);margin:4px 0 10px;padding-bottom:8px;border-bottom:1px solid color-mix(in srgb,var(--k) 18%,transparent)}
+.col ol{list-style:none;margin:0;padding:0}
+.col li{display:flex;gap:9px;align-items:baseline;padding:8px 0;border-top:1px solid color-mix(in srgb,var(--k) 14%,transparent)}
+.bd{flex:none;min-width:62px;text-align:center;font-size:10px;font-weight:800;padding:3px 7px;border-radius:999px;background:var(--k);color:#fff}
+.bd.t{background:transparent;color:var(--k);border:1px solid var(--k);font-weight:700}
+.li{line-height:1.35}.li small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.tba{color:var(--mut);font-style:italic}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:12px}
+.col.p li{display:block;padding:8px 0}
+.col.p small{display:block}
+.hide{display:none}
+footer{margin-top:34px;padding:16px 18px;color:var(--mut);font-size:12px;text-align:center;border-top:1px solid var(--line)}
+@media(max-width:560px){.wrap{padding-inline:10px}.schedule-hero{padding:26px 20px 24px;border-radius:0 0 14px 14px}.schedule-hero:after{right:-190px}.sub{font-size:13px}.bar{top:0}.bar button{flex:1 1 30%;padding:9px 8px;font-size:12px}.legend span{width:100%;border-radius:8px}.row{grid-template-columns:1fr;gap:3px}.sess{padding:12px}.sh{margin:-12px -12px 14px;padding:13px 12px}.cols{grid-template-columns:1fr}}
+@media print{.bar{display:none}.hide{display:block!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="schedule-hero">
+<span class="eyebrow">IC-ETCPE 2026 · IIT Jodhpur</span>
+<h1>Conference Schedule</h1>
+<p class="sub">19–20 December 2026 <span aria-hidden="true">·</span> Jodhpur Club and LHC-II</p>
+</header>
+<div class="bar" role="tablist" id="tabs"></div>
+<div class="legend" id="legend"></div>
+<main id="main"></main>
+<footer>Session timings and speakers are subject to change. TBA slots will be updated.</footer>
+</div>
+<script>
+const TH={C:"Catalysis for Green Process",G:"Green Energy: CCU & Green Hydrogen",W:"Waste-to-Wealth and Circular Economy",A:"AI/ML and Digitalization in Process Industries"};
+const D1=[["8:30–9:30", "Registration and Tea"], ["9:30–9:35", "Welcome address", "Convenor"], ["9:35–9:40", "Lamp lighting and guest facilitation"], ["9:40–9:50", "Address by Prof. Parag A. Deshpande", "Head, Chemical Engineering Department"], ["9:50–10:00", "Address by Institute Dignitaries"], ["10:00–10:10", "Address by Guest of Honor: Dr. Bhaskaran Mundayur", "Former Chairman and Chief Executive, Heavy Water Board, Department of Atomic Energy"], ["10:10–10:50", "Address and talk by Chief Guest: Prof. A.K. Suresh", "Vice President and PIC - Academic Administration, IIT Madras-Zanzibar", "hl"], ["10:50–11:15", "High Tea", "", "meal"], ["11:15–11:45", "Plenary talk 1: Dr. Bhaskaran Mundayur", "IIT Madras-Zanzibar. Chairs: Prof. Pradip K Tewari (Jal Jeevan Mission Professor Chair, IIT Jodhpur) and Prof. Debasis Sarkar (IIT Kharagpur)", "hl"], ["11:45–12:15", "Plenary talk 2: Dr. Ritesh Mittal", "Assistant General Manager, Engineers India Limited", "hl"], ["12:15–12:35", "Invited talk: Dr. Mallika Arjun", "CEO, Shakti Photon Solutions"], ["12:35–12:55", "To be announced"], ["12:55–13:15", "To be announced"], ["13:15–14:15", "Lunch", "", "meal"]];
+const S1={"n": "Parallel Session 1", "t": "14:15–16:15", "c": [{"k": "C", "ch": "Prof. Shelaka Gupta, Prof. Sumit Kamal", "i": ["K|Prof. Ewa Kowalska|Jagellonian University, Poland", "K|Prof. Sudhanshu Sharma|IIT Gandhinagar", "I|Dr. Harshal Agarwal|CSIR-CECRI", "I|Prof. Jainesh Jahveri|PDPU, Gandhinagar", "S|Astronic Lab Solutions", "T|CGP_PR_01|Ruchita Sokhte", "T|CGP_PR_02|Devyani Dahare", "T|CGP_PR_21|Mahalingesh Bagali"]}, {"k": "G", "ch": "Dr. Bablu Mordina, Prof. Jigar Halpati", "i": ["K|Prof. Eran Edri|Ben-Gurion University of the Negev, Israel", "I|Prof. Neha Antil|Forschungszentrum Jülich GmbH, Germany", "I|Prof. Ashish Yadav|IIT Roorkee", "I|Prof. Jay Pandey|BITS Pilani, Pilani", "S|DTech Solutions", "T|GEH_PR_07|Amita Chaudhary", "T|GEH_PR_15|Lekshmi S B", "T|GEH_PR_02|Sanskar Rahangdale"]}]};
+const S2={"n": "Parallel Session 2", "t": "17:00–19:00", "c": [{"k": "W", "ch": "Prof. Pratik Seth, Prof. Manoj Kumar Jena", "i": ["I|Prof. Akshay Modi|IISER Bhopal", "I|Dr. Arti Sahu|CSIR-CIMFR", "I|Prof. Harishchandra Singh|University of Oulu, Finland", "T|WWC_PR_01|Dr. Rwiddhi Sarkhel (TBC)", "T|WWC_PR_06|Patel Shilpaben Shankarbhai", "T|WWC_PR_04|Ashwin P Gaikwad"]}, {"k": "A", "ch": "Prof. Vimal Chandra Srivastava, Dr. Manokaran V.", "i": ["K|Prof. Debasis Sarkar|IIT Kharagpur", "K|Prof. Sridharakumar Narasimhan|IIT Madras", "K|Prof. Mani Bhushan|IIT Bombay", "I|Prof. Om Prakash|IIT Delhi", "T|AIP_PR_02|Suchandan Banerjee", "T|AIP_PR_03|Nisargendu H. Bhatt", "T|AIP_PR_07|Kahaan Shah", "X|To be announced"]}]};
+const D2a=[["9:00–9:30", "Registration", "LHC-II, Room 101"], ["9:30–10:00", "Plenary talk: Prof. Vimal Chandra Srivastava, IIT Roorkee", "Chair and Co-chair: Prof. Mani Bhushan and Prof. Swati Jindal", "hl"]];
+const S3={"n": "Parallel Session 3A", "t": "10:00–11:30", "c": [{"k": "C", "ch": "Prof. Sounak Roy, Prof. Mahesh Verma", "i": ["K|Prof. Marcin Kobielusz|Jagellonian University, Poland", "I|Prof. Shelaka Gupta|IIT Hyderabad", "T|CGP_PR_19|Mahalingesh Bagali", "T|CGP_PR_07|Velavali Shaik Mohammad Aakhib", "T|CGP_PR_08|Sushmit Saantra", "T|CGP_PR_09|Dr Ashish Unnarkat", "T|CGP_PR_10|Chetna Chauhan"]}, {"k": "G", "ch": "Prof. Eran Edri, Prof. Ashish Yadav", "i": ["K|Prof. Swatantra P Singh|IIT Bombay", "I|Dr. Bablu Mordina|DRDO, DMSRDE Kanpur", "I|Prof. Santosh K. Singh|Shiva Nadar Institute of Eminence, Delhi-NCR", "T|GEH_PR_08|Saurav Saha", "T|GEH_PR_11|Verma Bunty Sardar", "T|GEH_PR_14|Chandrahas Sahu"]}]};
+const S3b={"n": "Parallel Session 3B", "t": "11:45–13:15", "c": [{"k": "W", "ch": "Prof. Vinoth Kumar Raja, Dr Arti Sahu", "i": ["K|Prof. Arunima K. Singh|Arizona State University, USA", "I|Prof. Vikas Kumar Sangal|MNIT Jaipur", "T|WWC_PR_02|Dr. Sonal Rajoria (TBC)", "T|WWC_PR_03|Dr. Shiv Om Meena", "T|WWC_PR_10|Reetu Raj", "T|WWC_PR_14|Prashant Kumar", "T|WWC_PR_15|Neha Patni"]}, {"k": "C", "ch": "Prof. Marcin Kobielusz, Prof. Sudhanshu Sharma", "i": ["I|Prof. Pratik Seth|BITS Pilani, Pilani", "T|CGP_PR_12|Sunil Kumar Sahoo", "T|CGP_PR_13|Kishor S", "T|CGP_PR_14|Khushalchand Sanjay Garud", "T|CGP_PR_15|Aswanth S", "T|CGP_PR_05|Meghna Tamta", "T|CGP_PR_04|Javed Ahmad", "T|CGP_PR_20|Sharad Sontakke", "T|CGP_PR_18|Madhuri"]}]};
+const S4={"n": "Parallel Session 4", "t": "14:00–16:30", "c": [{"k": "W", "ch": "Prof. Akshay Modi, Prof. Harishchandra Singh", "i": ["K|Prof. V. N. Lad|SVNIT, Surat", "I|Prof. Rajan Singh|IIT Indore", "I|Prof. Sounak Roy|BITS Pilani, Hyderabad", "T|WWC_PR_16|Divya Patel", "T|WWC_PR_21|Sadhana Semwal", "T|WWC_PR_23|Dr. Ayush Dave", "T|WWC_PR_24|Mohd Aurif Shergujri", "T|WWC_PR_27|Aditi Singh", "T|WWC_PR_30|Dr Shailesh Ghodke", "T|WWC_PR_13|Sai Kiran D"]}, {"k": "G", "ch": "Prof. Swatantra P Singh, Dr. Prateek Dwivedi", "i": ["K|Prof. Vinoth Kumar Raja|NIT, Andhra Pradesh", "I|Dr. Tinku Baidya|CSIR-IICT", "T|GEH_PR_04|Anand Deepak Pawase", "T|GEH_PR_16|Minakshi Sharma", "T|WWC_PR_18|Sonika Pawar", "T|WWC_PR_17|Leena V Bora", "T|GEH_PR_19|Mohd Irshad (TBC)", "T|WWC_PR_05|Satish Kumar (TBC)", "T|WWC_PR_22|Khursheed Afroz Ansari (TBC)", "T|WWC_PR_29|Siddhant Desai (TBC)", "T|GEH_PR_06|Shivani (TBC)"], "n": "Green Energy and Waste-to-Wealth"}]};
+const D2c=[["16:30–17:30", "Poster Session and Tea", "See Poster Sessions", "meal"], ["17:30–18:00", "Award and Closing Ceremony", "", "hl"]];
+const P1={"t": "19 December · 16:15–17:00 · High Tea with poster", "c": [{"k": "C", "j": "Prof. Ewa Kowalska, Dr. Tinku Baidya, Prof. Rajan Singh", "i": "CGP_PO_08|Abullais Ghazi;CGP_PO_02|Jay Radheshyam Bhatia;CGP_PO_03|Neetika Katara;CGP_PO_04|Sana Irfan;CGP_PO_05|Zulqar Nain Ahmed;CGP_PO_06|Kishan Sen;CGP_PO_07|Basabdatta Chatterjee"}, {"k": "G", "j": "Prof. Jay Pandey, Dr. Neha Antil, Prof. Pratik Seth", "i": "GEH_PO_01|Manish Pandey;GEH_PO_02|Sujit Yuvraj Pimple;GEH_PO_03|Deepa Sadashiv Kshirsagar;GEH_PO_04|Swati Tripathi;GEH_PO_05|Sheetal Solanki;GEH_PO_06|Pratima Pandey;GEH_PO_18|Tushar Rajesh Lakhani;GEH_PO_07|Ganesh Bulusu (TBC)"}, {"k": "W", "j": "Prof. Vikas Kumar Sangal, Dr Arti Sahu, Prof. Akshay Modi", "i": "WWC_PO_02|Etisha Bhardwaj;WWC_PO_03|Srishti Sharma;WWC_PO_04|Ashutosh Pandey;WWC_PO_05|Priyanshi Mittal;WWC_PO_06|Mohit Kashyap;WWC_PO_07|Chauhan Dipenkumar Vinubhai;WWC_PO_13|Tanushri Rai;WWC_PO_16|Dr Ajeet Kumar Prajapati (TBC)"}, {"k": "A", "j": "Prof. Mani Bhushan, Prof. Sridharakumar Narasimhan, Prof. Om Prakash", "i": "AIP_PO_01|Utkarsh Gupta;AIP_PO_03|Nishu;AIP_PO_04|H B S Bharath Kumar (TBC)"}]};
+const P2={"t": "20 December · 16:30–17:30 · Poster Session and Tea", "c": [{"k": "C", "j": "Prof. Shelaka Gupta, Dr. Harshal Agarwal, Prof. Rajan Singh", "i": "CGP_PO_01|Sanskar Rahangdale;CGP_PO_09|Narendra Kumar Nagar;CGP_PO_11|Aditi Kumar;CGP_PO_12|Krushika Krishna Mhalshekar;CGP_PO_16|Neha Mishra;CGP_PO_17|Enika Yesepu;CGP_PO_18|Saurabh Tiwari"}, {"k": "G", "j": "Prof. Swatantra P Singh, Prof. Arunima K. Singh, Prof. Marcin Kobielusz", "i": "GEH_PO_08|Tinku Sharma;GEH_PO_13|Harsh Kalra;GEH_PO_20|Mohd Salim Siddiqi;GEH_PO_21|Shefali Gupta;GEH_PO_22|Sneha Chaurasiya;GEH_PO_24|Tejaswi D P;GEH_PO_19|Anushka Gajanan Kunde;GEH_PO_09|Prajakta Mhaske;GEH_PO_23|Saurav Saha;GEH_PO_15|Ritu"}, {"k": "W", "j": "Prof. V. N. Lad, Prof. Vinoth Kumar Raja, Prof. Ashish Yadav", "i": "WWC_PO_09|Avinash Kumar;WWC_PO_10|Keshab Sapkota;WWC_PO_11|Ahmed Fahadullah;WWC_PO_08|Subasana Parasar;WWC_PO_14|Prachi Manhar;WWC_PO_15|Tasaduq Hassan Wani;WWC_PO_18|Kunal Anil Dawale;WWC_PO_17|Dr. Swathi Pon Sakthi Sri. V (TBC)"}]};
+
+const BT={K:"Keynote",I:"Invited",S:"Sponsor"};
+const rows=a=>a.map(([t,e,s,c])=>`<div class="row"><div class="tm">${t}</div><div class="ev ${c||""}"><b>${e}</b>${s?`<small>${s}</small>`:""}</div></div>`).join("");
+const item=s=>{const[p,a,b]=s.split("|");
+ if(p=="X")return`<li><span class="bd t">Talk</span><span class="tba">${a}</span></li>`;
+ if(p=="T")return`<li><span class="bd t">Talk</span><span class="li">${b}<small>${a}</small></span></li>`;
+ return`<li><span class="bd">${BT[p]}</span><span class="li">${a}${b?`<small>${b}</small>`:""}</span></li>`};
+const sess=s=>`<section class="sess"><div class="sh"><h2>${s.n}</h2><span>${s.t} · LHC-II</span></div><div class="cols">${s.c.map(c=>`<div class="col" style="--k:var(--${c.k})"><h3>${c.n||TH[c.k]}</h3><div class="ch">Chairs: ${c.ch}</div><ol>${c.i.map(item).join("")}</ol></div>`).join("")}</div></section>`;
+const post=p=>`<section class="sess"><div class="sh"><h2>${p.t.split(" · ")[0]} Posters</h2><span>${p.t.split(" · ").slice(1).join(" · ")} · LHC-II</span></div><div class="pgrid">${p.c.map(c=>`<div class="col p" style="--k:var(--${c.k})"><h3>${TH[c.k]}</h3><div class="ch">Judges: ${c.j}</div><ol>${c.i.split(";").map(x=>{const[a,b]=x.split("|");return`<li class="li">${b}<small>${a}</small></li>`}).join("")}</ol></div>`).join("")}</div></section>`;
+const V={
+d1:`<h2 style="margin:26px 0 0">Morning programme · Jodhpur Club</h2>${rows(D1)}${sess(S1)}${rows([["16:15–17:00","High Tea with poster session","See the Posters tab","meal"]])}${sess(S2)}${rows([["19:00 onwards","Cultural Programme and Gala Dinner","Jodhpur Club","hl"]])}`,
+d2:`<h2 style="margin:26px 0 0">Opening · LHC-II</h2>${rows(D2a)}${sess(S3)}${rows([["11:30–11:45","Tea Break","","meal"]])}${sess(S3b)}${rows([["13:15–14:00","Lunch","","meal"]])}${sess(S4)}${rows(D2c)}`,
+po:post(P1)+post(P2)};
+const T=[["d1","Day 1 · Sat 19 Dec"],["d2","Day 2 · Sun 20 Dec"],["po","Posters"]];
+const tabs=document.getElementById("tabs"),main=document.getElementById("main");
+document.getElementById("legend").innerHTML=Object.keys(TH).map(k=>`<span><i style="background:var(--${k})"></i>${TH[k]}</span>`).join("");
+function show(id){tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.id==id));main.innerHTML=V[id];try{history.replaceState(null,"","#"+id)}catch(e){}}
+tabs.innerHTML=T.map(([i,l])=>`<button role="tab" data-id="${i}">${l}</button>`).join("");
+tabs.onclick=e=>{if(e.target.dataset.id)show(e.target.dataset.id)};
+show(V[location.hash.slice(1)]?location.hash.slice(1):"d1");
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(V[h])show(h)});
+</script>
+</body>
+</html>
