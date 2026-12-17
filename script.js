@@ -210,51 +210,6 @@ document.addEventListener('DOMContentLoaded', () => {
     revealObserver.observe(el);
   });
 
-  const speakerGrid = document.querySelector('.speakers .speaker-grid-all');
-  if (speakerGrid) {
-    const speakerCards = Array.from(speakerGrid.querySelectorAll(':scope > .speaker-card'));
-    const keynoteNames = [
-      'Prof. Ewa Kowalska',
-      'Prof. Marcin Kobielusz',
-      'Prof. Sonil Nanda',
-      'Prof. Vimal C. Srivastava',
-      'Prof. Debasis Sarkar',
-      'Prof. Sridharakumar Narasimhan',
-      'Prof. Sudhanshu Sharma',
-      'Prof. Mani Bhushan',
-      'Eran Edri',
-      'Harishchandra Singh',
-      'Dr. V. N. Lad',
-      'Dr. Vinoth Kumar Raja'
-    ];
-    const plenaryNames = ['Prof. K. Suresh Akkihebbal'];
-    const getCardName = card => card.querySelector('.speaker-name').textContent.trim();
-    const findCards = names => names.map(name => speakerCards.find(card => getCardName(card) === name)).filter(Boolean);
-    const categoryDefinitions = [
-      { id: 'plenary-speakers', title: 'Plenary Talk', cards: findCards(plenaryNames) },
-      { title: 'Keynote Talk', cards: findCards(keynoteNames) },
-      { title: 'Invited Talk', cards: speakerCards.filter(card => !plenaryNames.includes(getCardName(card)) && !keynoteNames.includes(getCardName(card))) }
-    ];
-    const speakerGroups = document.createElement('div');
-    speakerGroups.className = 'speaker-groups reveal visible';
-
-    categoryDefinitions.forEach(({ id, title, cards }) => {
-      const category = document.createElement('section');
-      category.className = 'speaker-category';
-      if (id) category.id = id;
-      const heading = document.createElement('h3');
-      heading.className = 'speaker-category-title';
-      heading.textContent = title;
-      const grid = document.createElement('div');
-      grid.className = 'speaker-grid-all';
-      grid.append(...cards);
-      category.append(heading, grid);
-      speakerGroups.append(category);
-    });
-
-    speakerGrid.replaceWith(speakerGroups);
-  }
-
   const localCommittee = document.querySelector('#comm-local .comm-multi-row');
   if (localCommittee) {
     const localMemberOrder = [
